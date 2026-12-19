@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makeup Directory</title><link rel="stylesheet" href="css/style.css">
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+  <script defer src="js/firebase.js"></script><script defer src="js/public.js"></script>
+</head>
+<body class="public-page">
+  <main class="hero-shell">
+    <div class="hero-photo" role="img" aria-label="Beauty editorial makeup portrait"></div>
+    <section class="hero-copy">
+      <a class="admin-login-link" href="login.html">Admin Login</a>
+      <p class="eyebrow">THE BEAUTY DIRECTORY</p>
+      <h1>Be the next<br>you.</h1>
+      <p class="hero-description">Discover beauty essentials and find the products that make you feel like yourself.</p>
+      <form class="search-form" id="public-search"><input id="search-input" type="search" placeholder="Search the directory" aria-label="Search makeup"><button type="submit" aria-label="Search">⌕</button></form>
+      <a class="browse-link" href="#directory">Explore the directory ↓</a>
+    </section>
+  </main>
+  <section class="public-directory" id="directory">
+    <div class="public-heading"><p class="eyebrow">THE COLLECTION</p><h2>Makeup directory</h2><span id="item-count" class="muted">Loading…</span></div>
+    <div id="makeup-list" class="card-grid"><p class="muted">Loading makeup…</p></div>
+    <p id="public-message" class="message" role="status"></p>
+  </section>
+  <footer class="site-footer">Makeup Directory</footer>
+</body></html>
